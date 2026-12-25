@@ -10,9 +10,3 @@ FSM-based detector for the sequence **1011** (Mealy, overlapping).
 
 ## Tools
 Xilinx Vivado
-
-## Simulation
-![Waveform](Screenshot 2026-12-25 221020.png)
-
-## Schematic
-![RTL schematic](Screenshot 2026-12-25 214535.png)
